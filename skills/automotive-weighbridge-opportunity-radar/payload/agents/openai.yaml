@@ -1,0 +1,19 @@
+version: "3.1.1"
+display_name: "保标·汽车衡商机雷达"
+display_name_en: "Automotive Weighbridge Opportunity Radar"
+short_description: "发现汽车衡整机及车辆称重系统采购机会"
+description: "筛选固定式/移动式汽车衡和车辆称重系统采购线索，区分整机供货、无人值守系统、改造维修、安装维保及计量服务。默认近30天先看首页，提取公告原文参数、施工界面、预算节点与资格要求，不把普通秤具或关键词命中视作确定商机。"
+default_prompt: "使用 $automotive-weighbridge-opportunity-radar 检索汽车衡及车辆称重系统采购线索，默认近30天先看首页，区分整机、系统、改造和服务项目，提取原文披露的参数、施工界面、预算节点和资格要求；未披露或需复核项标待核验。"
+examples_zh:
+  - "查全国近30天汽车衡、电子汽车衡和车辆衡采购公告，先看首页，排除普通电子秤和非车辆衡器。"
+  - "筛选四川汽车衡新建、更新和无人值守称重系统项目，提取公告披露的量程、秤台尺寸、系统配置、施工界面、预算口径、交付节点及原文链接。"
+  - "把这批汽车衡线索按整机供货、系统集成、改造维修、安装维保和计量服务分类，并列出匹配依据与资格/检定待核验项。"
+examples_en:
+  - "Find nationwide automotive weighbridge and vehicle-scale tenders from the past 30 days; show the first page and exclude unrelated retail scales."
+  - "Screen Sichuan projects for new or upgraded weighbridges and unattended vehicle-weighing systems; extract only disclosed capacity, deck size, system scope, civil-work interface, budget basis, milestones, and source links."
+  - "Classify these automotive-weighing leads into equipment supply, system integration, upgrades and repairs, installation and maintenance, or metrology services; flag fit evidence and eligibility gaps."
+
+interface:
+  display_name: "保标·汽车衡商机雷达"
+  short_description: "发现汽车衡整机及车辆称重系统采购机会"
+  default_prompt: "使用 $automotive-weighbridge-opportunity-radar 检索汽车衡及车辆称重系统采购线索，默认近30天先看首页，区分整机、系统、改造和服务项目，提取原文披露的参数、施工界面、预算节点和资格要求；未披露或需复核项标待核验。"
